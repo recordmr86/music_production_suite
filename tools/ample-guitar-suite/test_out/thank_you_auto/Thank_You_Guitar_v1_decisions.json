@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "name": "Thank_You_Guitar_v1",
+    "tempo": 80,
+    "key": "Eb",
+    "timeSignature": "6/8",
+    "author": "Ryan Record"
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "summary": {
+    "pitchedNotes": 150,
+    "fxEvents": 13,
+    "legatoCount": 22,
+    "bendCount": 0,
+    "vibratoCount": 12,
+    "palmMuteCount": 0,
+    "rifferMeasures": 16
+  },
+  "decisions": [
+    {
+      "step": 3,
+      "type": "Legato Slide",
+      "detail": "Str 1 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 6,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 3->4 (style profile)"
+    },
+    {
+      "step": 7,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 4->3 (style profile)"
+    },
+    {
+      "step": 51,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 54,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 3->4 (style profile)"
+    },
+    {
+      "step": 81,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 103,
+      "type": "Legato Slide",
+      "detail": "Str 1 Fret 8->6 (style profile)"
+    },
+    {
+      "step": 127,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 137,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 8->6 (style profile)"
+    },
+    {
+      "step": 151,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 4->3 (style profile)"
+    },
+    {
+      "step": 153,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 177,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 15,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 17,
+      "type": "Legato Slide",
+      "detail": "Str 2 Fret 1->3 (style profile)"
+    },
+    {
+      "step": 19,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 63,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 83,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 3->4 (style profile)"
+    },
+    {
+      "step": 127,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 16->15 (style profile)"
+    },
+    {
+      "step": 139,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 4->3 (style profile)"
+    },
+    {
+      "step": 159,
+      "type": "Legato Slide",
+      "detail": "Str 2 Fret 3->1 (style profile)"
+    },
+    {
+      "step": 179,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 3->4 (style profile)"
+    },
+    {
+      "step": 161,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 8->7 (style profile)"
+    },
+    {
+      "step": 12,
+      "type": "Hit Top(Mute)",
+      "detail": "vel=21 (bar 1 style placement)"
+    },
+    {
+      "step": 24,
+      "type": "Silent Press",
+      "detail": "vel=25 (bar 2 style placement)"
+    },
+    {
+      "step": 36,
+      "type": "Hit Top(Open)",
+      "detail": "vel=24 (bar 3 style placement)"
+    },
+    {
+      "step": 48,
+      "type": "Scratch",
+      "detail": "vel=24 (bar 4 style placement)"
+    },
+    {
+      "step": 60,
+      "type": "Hit Top(Mute)",
+      "detail": "vel=25 (bar 5 style placement)"
+    },
+    {
+      "step": 96,
+      "type": "Scratch",
+      "detail": "vel=18 (bar 8 style placement)"
+    },
+    {
+      "step": 108,
+      "type": "Hit Top(Mute)",
+      "detail": "vel=21 (bar 9 style placement)"
+    },
+    {
+      "step": 120,
+      "type": "Silent Press",
+      "detail": "vel=27 (bar 10 style placement)"
+    },
+    {
+      "step": 132,
+      "type": "Hit Top(Open)",
+      "detail": "vel=24 (bar 11 style placement)"
+    },
+    {
+      "step": 156,
+      "type": "Hit Top(Mute)",
+      "detail": "vel=27 (bar 13 style placement)"
+    },
+    {
+      "step": 168,
+      "type": "Silent Press",
+      "detail": "vel=21 (bar 14 style placement)"
+    },
+    {
+      "step": 180,
+      "type": "Hit Top(Open)",
+      "detail": "vel=23 (bar 15 style placement)"
+    },
+    {
+      "step": 192,
+      "type": "Scratch",
+      "detail": "vel=19 (bar 16 style placement)"
+    }
+  ]
+}

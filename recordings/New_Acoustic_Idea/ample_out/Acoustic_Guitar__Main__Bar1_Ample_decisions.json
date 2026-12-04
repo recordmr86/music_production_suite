@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "name": "Acoustic_Guitar__Main__Bar1_Ample",
+    "tempo": 80,
+    "key": "E",
+    "timeSignature": "4/4",
+    "author": "Ryan Record"
+  },
+  "startBar": 1,
+  "startBeat": 1,
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "decisions": [
+    {
+      "step": 25,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 3 bass note(s) from audio @ 4.516s"
+    },
+    {
+      "step": 24,
+      "type": "Legato Slide",
+      "detail": "Str 4 Fret 4->3 from audio @ 4.516s"
+    },
+    {
+      "step": 27,
+      "type": "Legato Slide",
+      "detail": "Str 3 Fret 0->2 from audio @ 5.074s"
+    },
+    {
+      "step": 63,
+      "type": "Legato Slide",
+      "detail": "Str 4 Fret 3->4 from audio @ 11.842s"
+    },
+    {
+      "step": 13,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 2->0 from audio @ 2.473s"
+    },
+    {
+      "step": 29,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 2->0 from audio @ 5.074s"
+    },
+    {
+      "step": 55,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 1->2 from audio @ 10.925s"
+    },
+    {
+      "step": 61,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 4->3 from audio @ 11.459s"
+    },
+    {
+      "step": 65,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 4->2 from audio @ 11.842s"
+    },
+    {
+      "step": 67,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 0->1 from audio @ 12.249s"
+    },
+    {
+      "step": 68,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 1->0 from audio @ 12.423s"
+    },
+    {
+      "step": 5,
+      "type": "Hit Top(Open)",
+      "detail": "vel=23, conf=0.98 from audio @ 0.789s"
+    },
+    {
+      "step": 21,
+      "type": "Hit Top(Mute)",
+      "detail": "vel=21, conf=0.75 from audio @ 3.773s"
+    },
+    {
+      "step": 33,
+      "type": "Hit Top(Open)",
+      "detail": "vel=24, conf=0.78 from audio @ 6.026s"
+    },
+    {
+      "step": 45,
+      "type": "Hit Top(Open)",
+      "detail": "vel=23, conf=0.79 from audio @ 8.278s"
+    },
+    {
+      "step": 57,
+      "type": "Hit Top(Open)",
+      "detail": "vel=22, conf=0.93 from audio @ 10.495s"
+    },
+    {
+      "step": 9,
+      "type": "Silent Press",
+      "detail": "vel=20, conf=0.6 from audio @ 1.533s"
+    },
+    {
+      "step": 37,
+      "type": "Silent Press",
+      "detail": "vel=21, conf=0.62 from audio @ 6.769s"
+    },
+    {
+      "step": 73,
+      "type": "Silent Press",
+      "detail": "vel=23, conf=0.55 from audio @ 13.514s"
+    }
+  ]
+}

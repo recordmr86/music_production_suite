@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "Christmas_Day_Auto_v1",
+    "tempo": 76,
+    "key": "C",
+    "timeSignature": "4/4",
+    "author": "Ryan Record"
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "summary": {
+    "pitchedNotes": 85,
+    "fxEvents": 6,
+    "legatoCount": 3,
+    "bendCount": 0,
+    "vibratoCount": 2,
+    "palmMuteCount": 0,
+    "rifferMeasures": 8
+  },
+  "decisions": [
+    {
+      "step": 24,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 2->0 (style profile)"
+    },
+    {
+      "step": 44,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 2->0 (style profile)"
+    },
+    {
+      "step": 102,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 0->2 (style profile)"
+    },
+    {
+      "step": 13,
+      "type": "Hit Top(Mute)",
+      "detail": "vel=21 (bar 1 style placement)"
+    },
+    {
+      "step": 32,
+      "type": "Silent Press",
+      "detail": "vel=25 (bar 2 style placement)"
+    },
+    {
+      "step": 45,
+      "type": "Hit Top(Open)",
+      "detail": "vel=24 (bar 3 style placement)"
+    },
+    {
+      "step": 64,
+      "type": "Scratch",
+      "detail": "vel=24 (bar 4 style placement)"
+    },
+    {
+      "step": 77,
+      "type": "Hit Top(Mute)",
+      "detail": "vel=25 (bar 5 style placement)"
+    },
+    {
+      "step": 128,
+      "type": "Scratch",
+      "detail": "vel=18 (bar 8 style placement)"
+    }
+  ]
+}

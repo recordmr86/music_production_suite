@@ -1,0 +1,79 @@
+{
+  "name": "Ryan Christmas Day Taste Profile",
+  "learnedAt": "2026-12-02T19:42:54.544Z",
+  "deltas": {
+    "velocityMedianShift": -22,
+    "velocitySpreadChange": 44,
+    "avgSustainRatio": 1.5,
+    "legatoAdded": 23,
+    "fxAdded": 17,
+    "vibratoAdded": 10
+  },
+  "beforeStats": {
+    "noteCount": 93,
+    "totalBars": 8,
+    "velMin": 80,
+    "velP25": 80,
+    "velMedian": 80,
+    "velP75": 80,
+    "velMax": 80,
+    "avgDurSteps": 2.94,
+    "legatoCount": 0,
+    "vibratoCount": 0,
+    "vibratoRange": [
+      28,
+      60
+    ],
+    "fxCount": 0,
+    "fxMin": 18,
+    "fxMax": 30,
+    "fxTypes": {}
+  },
+  "afterStats": {
+    "noteCount": 236,
+    "totalBars": 24,
+    "velMin": 36,
+    "velP25": 50,
+    "velMedian": 58,
+    "velP75": 64,
+    "velMax": 80,
+    "avgDurSteps": 4.4,
+    "legatoCount": 23,
+    "vibratoCount": 10,
+    "vibratoRange": [
+      28,
+      60
+    ],
+    "fxCount": 17,
+    "fxMin": 18,
+    "fxMax": 30,
+    "fxTypes": {
+      "Scratch": 7,
+      "Hit Top(Mute)": 4,
+      "Silent Press": 4,
+      "Hit Top(Open)": 2
+    }
+  },
+  "velocityRange": {
+    "min": 36,
+    "median": 58,
+    "max": 80,
+    "fxMin": 18,
+    "fxMax": 30
+  },
+  "sustainLetRing": true,
+  "preferOpenStrings": true,
+  "legatoDensityPerBar": 1.15,
+  "fxDensityPerBar": 0.85,
+  "vibratoDensityPerBar": 0.5,
+  "vibratoRange": [
+    28,
+    60
+  ],
+  "preferredFxMix": [
+    "Scratch",
+    "Hit Top(Mute)",
+    "Silent Press",
+    "Hit Top(Open)"
+  ]
+}

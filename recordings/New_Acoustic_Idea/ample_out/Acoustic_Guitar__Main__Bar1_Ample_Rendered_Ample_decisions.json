@@ -1,0 +1,243 @@
+{
+  "meta": {
+    "name": "Acoustic_Guitar__Main__Bar1_Ample_Rendered_Ample",
+    "tempo": 80,
+    "key": "E",
+    "timeSignature": "4/4",
+    "author": "Ryan Record"
+  },
+  "startBar": 1,
+  "startBeat": 1,
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": []
+  },
+  "decisions": [
+    {
+      "step": 51,
+      "type": "Bend",
+      "detail": "Str 1 Fret 1: Bend (+0.6st) from audio @ 9.183s"
+    },
+    {
+      "step": 17,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 3 bass note(s) from audio @ 3.007s"
+    },
+    {
+      "step": 25,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 3 bass note(s) from audio @ 4.505s"
+    },
+    {
+      "step": 30,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 2 bass note(s) from audio @ 5.422s"
+    },
+    {
+      "step": 33,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 4 bass note(s) from audio @ 5.979s"
+    },
+    {
+      "step": 52,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 2 bass note(s) from audio @ 9.567s"
+    },
+    {
+      "step": 61,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 4 bass note(s) from audio @ 11.25s"
+    },
+    {
+      "step": 62,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 5 bass note(s) from audio @ 11.436s"
+    },
+    {
+      "step": 63,
+      "type": "Palm Mute",
+      "detail": "Applied PM to 5 bass note(s) from audio @ 11.633s"
+    },
+    {
+      "step": 33,
+      "type": "Legato Slide",
+      "detail": "Str 3 Fret 2->0 from audio @ 6.56s"
+    },
+    {
+      "step": 32,
+      "type": "Legato Slide",
+      "detail": "Str 4 Fret 5->3 from audio @ 6.56s"
+    },
+    {
+      "step": 37,
+      "type": "Legato Slide",
+      "detail": "Str 3 Fret 2->0 from audio @ 7.117s"
+    },
+    {
+      "step": 36,
+      "type": "Legato Slide",
+      "detail": "Str 4 Fret 3->7 from audio @ 7.117s"
+    },
+    {
+      "step": 65,
+      "type": "Legato Slide",
+      "detail": "Str 1 Fret 2->4 from audio @ 12.33s"
+    },
+    {
+      "step": 64,
+      "type": "Legato Slide",
+      "detail": "Str 2 Fret 7->6 from audio @ 12.33s"
+    },
+    {
+      "step": 67,
+      "type": "Legato Slide",
+      "detail": "Str 3 Fret 0->1 from audio @ 12.33s"
+    },
+    {
+      "step": 64,
+      "type": "Legato Slide",
+      "detail": "Str 4 Fret 3->2 from audio @ 12.33s"
+    },
+    {
+      "step": 2,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 2->4 from audio @ 0.813s"
+    },
+    {
+      "step": 7,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 4->2 from audio @ 0.998s"
+    },
+    {
+      "step": 8,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 2->4 from audio @ 1.091s"
+    },
+    {
+      "step": 10,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 4->2 from audio @ 1.8s"
+    },
+    {
+      "step": 14,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 5->3 from audio @ 2.426s"
+    },
+    {
+      "step": 13,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 2->0 from audio @ 2.426s"
+    },
+    {
+      "step": 14,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 7->5 from audio @ 2.426s"
+    },
+    {
+      "step": 21,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 3->4 from audio @ 3.553s"
+    },
+    {
+      "step": 24,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 4->3 from audio @ 4.505s"
+    },
+    {
+      "step": 27,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 0->2 from audio @ 4.644s"
+    },
+    {
+      "step": 31,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 0->2 from audio @ 5.979s"
+    },
+    {
+      "step": 30,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 7->5 from audio @ 5.979s"
+    },
+    {
+      "step": 30,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 5 Fret 8->7 from audio @ 5.979s"
+    },
+    {
+      "step": 57,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 3->4 from audio @ 11.436s"
+    },
+    {
+      "step": 68,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 4->1 from audio @ 12.33s"
+    },
+    {
+      "step": 68,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 2 Fret 6->8 from audio @ 12.33s"
+    },
+    {
+      "step": 68,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 3 Fret 1->0 from audio @ 12.33s"
+    },
+    {
+      "step": 67,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 2->0 from audio @ 12.33s"
+    },
+    {
+      "step": 69,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 1 Fret 1->0 from audio @ 12.504s"
+    },
+    {
+      "step": 68,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 0->2 from audio @ 12.504s"
+    },
+    {
+      "step": 71,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 5 Fret 8->7 from audio @ 13.34s"
+    },
+    {
+      "step": 72,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 5 Fret 7->4 from audio @ 13.56s"
+    },
+    {
+      "step": 74,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 5 Fret 4->7 from audio @ 13.642s"
+    },
+    {
+      "step": 76,
+      "type": "Hammer-On/Pull-Off",
+      "detail": "Str 4 Fret 2->3 from audio @ 13.839s"
+    },
+    {
+      "step": 33,
+      "type": "Vibrato",
+      "detail": "Str 1 Fret 1: 61% (5.7Hz, 55.1¢) @ 5.979s"
+    },
+    {
+      "step": 46,
+      "type": "Hit Top(Open)",
+      "detail": "vel=31, conf=0.98 from audio @ 8.44s"
+    },
+    {
+      "step": 53,
+      "type": "Hit Top(Open)",
+      "detail": "vel=37, conf=0.98 from audio @ 9.752s"
+    },
+    {
+      "step": 60,
+      "type": "Hit Top(Open)",
+      "detail": "vel=39, conf=0.98 from audio @ 11.064s"
+    }
+  ]
+}

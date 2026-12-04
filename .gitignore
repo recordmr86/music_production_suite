@@ -1,0 +1,34 @@
+# Secrets & credentials
+.env
+.env.*
+**/.hf_token
+*.token
+*.key
+*.pem
+
+# OS & editor files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Audio & large media files (kept local to avoid bloating Git)
+*.wav
+*.mp3
+*.flac
+*.aif
+*.aiff
+*.ogg
+*.m4a
+
+# REAPER backups, peak caches, and large prior-project DAW files
+*.RPP-bak
+*.rpp-bak
+*.reapeaks
+prior projects/**/*.RPP
+
+# Node / Python build & cache artifacts
+node_modules/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

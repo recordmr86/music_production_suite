@@ -1,0 +1,999 @@
+{
+  "generatedAt": "2026-12-02T19:57:04.417Z",
+  "corpusCount": 7,
+  "scoresAnalyzed": [
+    {
+      "title": "God Eternal, Lord of Time",
+      "format": "musicxml",
+      "key": "D major",
+      "tempo": 100,
+      "timeSignature": "4/4",
+      "bars": 10,
+      "tracks": 4
+    },
+    {
+      "title": "Within the Grip of Sovereign Love",
+      "format": "musicxml",
+      "key": "G major",
+      "tempo": 90,
+      "timeSignature": "1/4",
+      "bars": 17,
+      "tracks": 4
+    },
+    {
+      "title": "Moonbeam_to_Dorico",
+      "format": "musicxml",
+      "key": "C major",
+      "tempo": 88,
+      "timeSignature": "4/4",
+      "bars": 101,
+      "tracks": 21
+    },
+    {
+      "title": "Stolen Hours",
+      "format": "musicxml",
+      "key": "C major",
+      "tempo": 72,
+      "timeSignature": "3/4",
+      "bars": 102,
+      "tracks": 14
+    },
+    {
+      "title": "Thank You For Appointing Us",
+      "format": "musicxml",
+      "key": "Eb major",
+      "tempo": 80,
+      "timeSignature": "6/8",
+      "bars": 16,
+      "tracks": 4
+    },
+    {
+      "title": "The Waitress 2 MIDI",
+      "format": "midi",
+      "key": "D major",
+      "tempo": 132,
+      "timeSignature": "4/4",
+      "bars": 192,
+      "tracks": 25
+    },
+    {
+      "title": "When That Star Shown Bright Dorico",
+      "format": "musicxml",
+      "key": "G major",
+      "tempo": 116,
+      "timeSignature": "4/4",
+      "bars": 132,
+      "tracks": 26
+    }
+  ],
+  "harmonyProfile": {
+    "avgHarmonicRhythmBeats": 1.61,
+    "topChords": [
+      {
+        "roman": "I",
+        "count": 200,
+        "pct": 10.9
+      },
+      {
+        "roman": "bVII",
+        "count": 130,
+        "pct": 7.1
+      },
+      {
+        "roman": "bVI",
+        "count": 124,
+        "pct": 6.8
+      },
+      {
+        "roman": "vi7",
+        "count": 114,
+        "pct": 6.2
+      },
+      {
+        "roman": "ii7",
+        "count": 112,
+        "pct": 6.1
+      },
+      {
+        "roman": "IVmaj7",
+        "count": 105,
+        "pct": 5.7
+      },
+      {
+        "roman": "IV",
+        "count": 101,
+        "pct": 5.5
+      },
+      {
+        "roman": "V",
+        "count": 100,
+        "pct": 5.5
+      },
+      {
+        "roman": "Vsus4",
+        "count": 95,
+        "pct": 5.2
+      },
+      {
+        "roman": "ii",
+        "count": 83,
+        "pct": 4.5
+      },
+      {
+        "roman": "vi",
+        "count": 82,
+        "pct": 4.5
+      },
+      {
+        "roman": "Iadd9",
+        "count": 80,
+        "pct": 4.4
+      },
+      {
+        "roman": "Isus4",
+        "count": 74,
+        "pct": 4
+      },
+      {
+        "roman": "V7",
+        "count": 73,
+        "pct": 4
+      },
+      {
+        "roman": "V/ii",
+        "count": 69,
+        "pct": 3.8
+      }
+    ],
+    "inversionMixPct": {
+      "root": 61.3,
+      "firstInversion": 15.4,
+      "secondInversion": 19.1
+    },
+    "topProgressions": [
+      {
+        "label": "I -> V -> I",
+        "count": 7
+      },
+      {
+        "label": "bVI -> bVII -> bVI",
+        "count": 7
+      },
+      {
+        "label": "I -> IV -> I",
+        "count": 6
+      },
+      {
+        "label": "vi7 -> Iadd9 -> Imaj7",
+        "count": 6
+      },
+      {
+        "label": "Vsus4 -> ii7 -> Vsus4",
+        "count": 5
+      },
+      {
+        "label": "I -> vi7 -> Iadd9",
+        "count": 5
+      },
+      {
+        "label": "vi7 -> Imaj7 -> vi7",
+        "count": 5
+      },
+      {
+        "label": "V -> I -> V",
+        "count": 5
+      },
+      {
+        "label": "I -> Isus4 -> I",
+        "count": 4
+      },
+      {
+        "label": "ii -> bVII -> ii",
+        "count": 4
+      },
+      {
+        "label": "IVmaj7 -> Isus4 -> Iadd9",
+        "count": 4
+      },
+      {
+        "label": "Isus4 -> I -> Vsus4",
+        "count": 4
+      },
+      {
+        "label": "bVII -> bVI -> bVII",
+        "count": 4
+      },
+      {
+        "label": "vi -> I -> vi7",
+        "count": 4
+      },
+      {
+        "label": "V -> vi -> I",
+        "count": 4
+      }
+    ],
+    "topCadences": [
+      {
+        "label": "V7 -> I",
+        "count": 3
+      },
+      {
+        "label": "V -> I",
+        "count": 1
+      },
+      {
+        "label": "V/V -> IVmaj7",
+        "count": 1
+      },
+      {
+        "label": "ii -> vi",
+        "count": 1
+      },
+      {
+        "label": "V/ii -> V/vi",
+        "count": 1
+      },
+      {
+        "label": "Isus4 -> I",
+        "count": 1
+      },
+      {
+        "label": "V/V -> V",
+        "count": 1
+      },
+      {
+        "label": "vi -> vi7",
+        "count": 1
+      },
+      {
+        "label": "IV -> vi",
+        "count": 1
+      }
+    ],
+    "transitionProbabilities": {
+      "I": {
+        "V": 0.152,
+        "IV": 0.143,
+        "vi7": 0.114,
+        "Vsus4": 0.095,
+        "Isus4": 0.076,
+        "bVII": 0.067,
+        "Iadd9": 0.067,
+        "V7": 0.048,
+        "vi": 0.048,
+        "iii": 0.038,
+        "iv": 0.038,
+        "Imaj7": 0.038,
+        "bVI": 0.019,
+        "IVmaj7": 0.019,
+        "ii7": 0.019,
+        "V/ii": 0.019
+      },
+      "IV": {
+        "I": 0.175,
+        "vi": 0.159,
+        "ii7": 0.095,
+        "V": 0.063,
+        "ii": 0.063,
+        "Isus4": 0.063,
+        "iii": 0.063,
+        "Vsus4": 0.048,
+        "bVII": 0.048,
+        "V/V": 0.032,
+        "vi7": 0.032,
+        "V/ii": 0.032,
+        "bVI": 0.032,
+        "IVmaj7": 0.032,
+        "V/vi": 0.016,
+        "viio": 0.016,
+        "iv": 0.016,
+        "V7": 0.016
+      },
+      "V": {
+        "I": 0.211,
+        "vi": 0.132,
+        "V7": 0.079,
+        "ii": 0.066,
+        "Isus4": 0.066,
+        "bVII": 0.066,
+        "Iadd9": 0.066,
+        "Vsus4": 0.053,
+        "vi7": 0.053,
+        "IV": 0.039,
+        "viio": 0.039,
+        "ii7": 0.026,
+        "bVI": 0.026,
+        "iii": 0.026,
+        "V/V": 0.013,
+        "IVmaj7": 0.013,
+        "Imaj7": 0.013,
+        "V/ii": 0.013
+      },
+      "V/vi": {
+        "vi": 0.19,
+        "iv": 0.19,
+        "V/ii": 0.143,
+        "ii": 0.095,
+        "V/V": 0.095,
+        "bVII": 0.048,
+        "IVmaj7": 0.048,
+        "V": 0.048,
+        "viio": 0.048,
+        "bVI": 0.048,
+        "iii": 0.048
+      },
+      "vi": {
+        "I": 0.167,
+        "IV": 0.133,
+        "ii7": 0.1,
+        "V/V": 0.1,
+        "V": 0.067,
+        "V/ii": 0.067,
+        "Iadd9": 0.05,
+        "IVmaj7": 0.05,
+        "vi7": 0.05,
+        "Vsus4": 0.033,
+        "V/vi": 0.033,
+        "viio": 0.033,
+        "Imaj7": 0.033,
+        "ii": 0.033,
+        "Isus4": 0.017,
+        "iii": 0.017,
+        "bVI": 0.017
+      },
+      "V/V": {
+        "V/ii": 0.211,
+        "bVII": 0.105,
+        "I": 0.079,
+        "V": 0.079,
+        "bVI": 0.079,
+        "vi7": 0.079,
+        "IV": 0.079,
+        "ii": 0.079,
+        "Vsus4": 0.053,
+        "viio": 0.053,
+        "IVmaj7": 0.026,
+        "vi": 0.026,
+        "V/vi": 0.026,
+        "iii": 0.026
+      },
+      "bVI": {
+        "bVII": 0.25,
+        "V/ii": 0.159,
+        "iv": 0.114,
+        "V/V": 0.091,
+        "Vsus4": 0.068,
+        "V/vi": 0.068,
+        "V": 0.045,
+        "ii7": 0.045,
+        "I": 0.023,
+        "IV": 0.023,
+        "viio": 0.023,
+        "Isus4": 0.023,
+        "vi": 0.023,
+        "ii": 0.023,
+        "V7": 0.023
+      },
+      "ii": {
+        "Vsus4": 0.121,
+        "bVII": 0.121,
+        "vi": 0.121,
+        "IV": 0.086,
+        "viio": 0.069,
+        "I": 0.069,
+        "V7": 0.069,
+        "Isus4": 0.052,
+        "V": 0.052,
+        "vi7": 0.052,
+        "ii7": 0.052,
+        "iii": 0.034,
+        "IVmaj7": 0.034,
+        "V/V": 0.017,
+        "iv": 0.017,
+        "V/ii": 0.017,
+        "Iadd9": 0.017
+      },
+      "Vsus4": {
+        "Isus4": 0.16,
+        "I": 0.147,
+        "ii7": 0.133,
+        "V7": 0.08,
+        "vi": 0.067,
+        "bVII": 0.067,
+        "vi7": 0.067,
+        "V": 0.053,
+        "Iadd9": 0.053,
+        "bVI": 0.04,
+        "ii": 0.027,
+        "V/V": 0.027,
+        "V/vi": 0.013,
+        "IVmaj7": 0.013,
+        "Imaj7": 0.013,
+        "iv": 0.013,
+        "V/ii": 0.013,
+        "viio": 0.013
+      },
+      "iii": {
+        "V/vi": 0.174,
+        "ii": 0.13,
+        "I": 0.13,
+        "Iadd9": 0.13,
+        "IVmaj7": 0.087,
+        "V": 0.087,
+        "viio": 0.087,
+        "vi": 0.043,
+        "Imaj7": 0.043,
+        "V/ii": 0.043,
+        "V7": 0.043
+      },
+      "Isus4": {
+        "I": 0.237,
+        "Vsus4": 0.186,
+        "Iadd9": 0.119,
+        "bVI": 0.085,
+        "V": 0.068,
+        "IV": 0.068,
+        "vi7": 0.068,
+        "ii": 0.051,
+        "bVII": 0.034,
+        "Imaj7": 0.034,
+        "iii": 0.017,
+        "vi": 0.017,
+        "iv": 0.017
+      },
+      "V7": {
+        "V": 0.186,
+        "I": 0.14,
+        "ii": 0.093,
+        "IV": 0.093,
+        "Imaj7": 0.093,
+        "Isus4": 0.07,
+        "ii7": 0.07,
+        "vi7": 0.047,
+        "Vsus4": 0.047,
+        "Iadd9": 0.047,
+        "V/V": 0.023,
+        "V/vi": 0.023,
+        "bVI": 0.023,
+        "vi": 0.023,
+        "IVmaj7": 0.023
+      },
+      "bVII": {
+        "bVI": 0.154,
+        "IV": 0.108,
+        "Isus4": 0.108,
+        "ii": 0.108,
+        "ii7": 0.108,
+        "V": 0.092,
+        "viio": 0.077,
+        "vi7": 0.062,
+        "V/V": 0.062,
+        "V/ii": 0.046,
+        "V/vi": 0.031,
+        "Vsus4": 0.015,
+        "iv": 0.015,
+        "I": 0.015
+      },
+      "viio": {
+        "V": 0.217,
+        "ii": 0.13,
+        "iv": 0.13,
+        "vi": 0.087,
+        "bVI": 0.087,
+        "V/V": 0.087,
+        "V/vi": 0.043,
+        "Imaj7": 0.043,
+        "I": 0.043,
+        "Vsus4": 0.043,
+        "iii": 0.043,
+        "bVII": 0.043
+      },
+      "V/ii": {
+        "bVII": 0.163,
+        "iv": 0.14,
+        "V/vi": 0.093,
+        "bVI": 0.093,
+        "ii": 0.07,
+        "vi7": 0.07,
+        "V/V": 0.07,
+        "vi": 0.07,
+        "Vsus4": 0.047,
+        "Iadd9": 0.047,
+        "iii": 0.047,
+        "Isus4": 0.047,
+        "IVmaj7": 0.023,
+        "viio": 0.023
+      },
+      "vi7": {
+        "ii7": 0.162,
+        "Iadd9": 0.132,
+        "IVmaj7": 0.103,
+        "I": 0.103,
+        "Imaj7": 0.103,
+        "Vsus4": 0.088,
+        "vi": 0.074,
+        "V": 0.074,
+        "ii": 0.059,
+        "Isus4": 0.044,
+        "V/ii": 0.044,
+        "IV": 0.015
+      },
+      "IVmaj7": {
+        "Isus4": 0.216,
+        "bVII": 0.162,
+        "vi7": 0.135,
+        "IV": 0.135,
+        "Vsus4": 0.054,
+        "I": 0.054,
+        "vi": 0.054,
+        "V7": 0.054,
+        "ii7": 0.054,
+        "V/V": 0.027,
+        "ii": 0.027,
+        "V": 0.027
+      },
+      "Iadd9": {
+        "IVmaj7": 0.192,
+        "Imaj7": 0.154,
+        "ii7": 0.135,
+        "I": 0.115,
+        "Vsus4": 0.096,
+        "vi7": 0.096,
+        "V": 0.058,
+        "ii": 0.058,
+        "V/ii": 0.019,
+        "Isus4": 0.019,
+        "vi": 0.019,
+        "V7": 0.019,
+        "iii": 0.019
+      },
+      "ii7": {
+        "Vsus4": 0.18,
+        "V7": 0.148,
+        "ii": 0.098,
+        "bVII": 0.082,
+        "vi7": 0.066,
+        "IV": 0.066,
+        "V": 0.049,
+        "IVmaj7": 0.049,
+        "vi": 0.049,
+        "V/V": 0.049,
+        "iv": 0.049,
+        "V/ii": 0.033,
+        "I": 0.016,
+        "Iadd9": 0.016,
+        "bVI": 0.016,
+        "Imaj7": 0.016,
+        "iii": 0.016
+      },
+      "iv": {
+        "bVI": 0.2,
+        "V/V": 0.2,
+        "V7": 0.167,
+        "Imaj7": 0.1,
+        "I": 0.067,
+        "V/ii": 0.067,
+        "V/vi": 0.067,
+        "Vsus4": 0.033,
+        "ii": 0.033,
+        "Isus4": 0.033,
+        "bVII": 0.033
+      },
+      "Imaj7": {
+        "vi7": 0.286,
+        "Iadd9": 0.229,
+        "I": 0.114,
+        "iii": 0.057,
+        "Vsus4": 0.057,
+        "V/ii": 0.057,
+        "IV": 0.057,
+        "V7": 0.057,
+        "ii": 0.029,
+        "IVmaj7": 0.029,
+        "V": 0.029
+      }
+    }
+  },
+  "voiceLeadingProfile": {
+    "melodyMotionPct": {
+      "repeat": 17.8,
+      "stepwise": 53.8,
+      "smallLeap": 16.8,
+      "largeLeap": 11.6,
+      "leapStepwiseRecoveryPct": 23.4
+    },
+    "innerVoiceMotionPct": {
+      "repeat": 33.6,
+      "stepwise": 39.6,
+      "smallLeap": 14.9,
+      "largeLeap": 11.8
+    },
+    "bassMotionPct": {
+      "repeat": 32.9,
+      "stepwise": 26,
+      "smallLeap": 9.9,
+      "largeLeap": 31.2
+    },
+    "outerVoiceCounterpointPct": {
+      "contrary": 24.6,
+      "oblique": 50.7,
+      "similar": 21.6,
+      "parallel": 3.2,
+      "parallel5thsRatePct": 0.5,
+      "parallel8vesRatePct": 1.7
+    }
+  },
+  "orchestrationProfile": {
+    "instrumentTessituras": {
+      "soprano": {
+        "family": "choir_lead",
+        "scoresPresent": 4,
+        "minMidi": 57,
+        "maxMidi": 79,
+        "medianMidi": 69,
+        "rangeNames": "A3 – G5 (med A4)",
+        "avgActivityRatio": 0.79
+      },
+      "alto": {
+        "family": "choir_lead",
+        "scoresPresent": 4,
+        "minMidi": 55,
+        "maxMidi": 76,
+        "medianMidi": 64,
+        "rangeNames": "G3 – E5 (med E4)",
+        "avgActivityRatio": 0.77
+      },
+      "tenor": {
+        "family": "choir_lead",
+        "scoresPresent": 7,
+        "minMidi": 45,
+        "maxMidi": 70,
+        "medianMidi": 57,
+        "rangeNames": "A2 – Bb4 (med A3)",
+        "avgActivityRatio": 0.73
+      },
+      "bass_voice": {
+        "family": "choir_lead",
+        "scoresPresent": 3,
+        "minMidi": 38,
+        "maxMidi": 55,
+        "medianMidi": 48,
+        "rangeNames": "D2 – G3 (med C3)",
+        "avgActivityRatio": 0.97
+      },
+      "flute": {
+        "family": "woodwinds",
+        "scoresPresent": 4,
+        "minMidi": 57,
+        "maxMidi": 95,
+        "medianMidi": 77,
+        "rangeNames": "A3 – B6 (med F5)",
+        "avgActivityRatio": 0.47
+      },
+      "oboe": {
+        "family": "woodwinds",
+        "scoresPresent": 4,
+        "minMidi": 58,
+        "maxMidi": 88,
+        "medianMidi": 73,
+        "rangeNames": "Bb3 – E6 (med Db5)",
+        "avgActivityRatio": 0.45
+      },
+      "clarinet": {
+        "family": "woodwinds",
+        "scoresPresent": 4,
+        "minMidi": 55,
+        "maxMidi": 88,
+        "medianMidi": 70,
+        "rangeNames": "G3 – E6 (med Bb4)",
+        "avgActivityRatio": 0.41
+      },
+      "bassoon": {
+        "family": "woodwinds",
+        "scoresPresent": 3,
+        "minMidi": 36,
+        "maxMidi": 72,
+        "medianMidi": 54,
+        "rangeNames": "C2 – C5 (med F#3)",
+        "avgActivityRatio": 0.39
+      },
+      "horn": {
+        "family": "brass",
+        "scoresPresent": 4,
+        "minMidi": 45,
+        "maxMidi": 74,
+        "medianMidi": 63,
+        "rangeNames": "A2 – D5 (med Eb4)",
+        "avgActivityRatio": 0.46
+      },
+      "trumpet": {
+        "family": "brass",
+        "scoresPresent": 4,
+        "minMidi": 57,
+        "maxMidi": 86,
+        "medianMidi": 71,
+        "rangeNames": "A3 – D6 (med B4)",
+        "avgActivityRatio": 0.37
+      },
+      "timpani": {
+        "family": "percussion",
+        "scoresPresent": 3,
+        "minMidi": 39,
+        "maxMidi": 60,
+        "medianMidi": 50,
+        "rangeNames": "Eb2 – C4 (med D3)",
+        "avgActivityRatio": 0.12
+      },
+      "harp": {
+        "family": "keys_guitar",
+        "scoresPresent": 1,
+        "minMidi": 53,
+        "maxMidi": 103,
+        "medianMidi": 68,
+        "rangeNames": "F3 – G7 (med Ab4)",
+        "avgActivityRatio": 0.13
+      },
+      "violin1": {
+        "family": "strings",
+        "scoresPresent": 4,
+        "minMidi": 60,
+        "maxMidi": 95,
+        "medianMidi": 81,
+        "rangeNames": "C4 – B6 (med A5)",
+        "avgActivityRatio": 0.63
+      },
+      "violin2": {
+        "family": "strings",
+        "scoresPresent": 4,
+        "minMidi": 60,
+        "maxMidi": 95,
+        "medianMidi": 75,
+        "rangeNames": "C4 – B6 (med Eb5)",
+        "avgActivityRatio": 0.61
+      },
+      "viola": {
+        "family": "strings",
+        "scoresPresent": 4,
+        "minMidi": 52,
+        "maxMidi": 81,
+        "medianMidi": 66,
+        "rangeNames": "E3 – A5 (med F#4)",
+        "avgActivityRatio": 0.62
+      },
+      "cello": {
+        "family": "strings",
+        "scoresPresent": 4,
+        "minMidi": 39,
+        "maxMidi": 76,
+        "medianMidi": 55,
+        "rangeNames": "Eb2 – E5 (med G3)",
+        "avgActivityRatio": 0.64
+      },
+      "contrabass": {
+        "family": "strings",
+        "scoresPresent": 4,
+        "minMidi": 25,
+        "maxMidi": 64,
+        "medianMidi": 42,
+        "rangeNames": "Db1 – E4 (med F#2)",
+        "avgActivityRatio": 0.55
+      },
+      "alto_sax": {
+        "family": "saxes",
+        "scoresPresent": 1,
+        "minMidi": 57,
+        "maxMidi": 85,
+        "medianMidi": 73,
+        "rangeNames": "A3 – Db6 (med Db5)",
+        "avgActivityRatio": 0.62
+      },
+      "tenor_sax": {
+        "family": "saxes",
+        "scoresPresent": 1,
+        "minMidi": 43,
+        "maxMidi": 71,
+        "medianMidi": 59,
+        "rangeNames": "G2 – B4 (med B3)",
+        "avgActivityRatio": 0.59
+      },
+      "bari_sax": {
+        "family": "saxes",
+        "scoresPresent": 1,
+        "minMidi": 39,
+        "maxMidi": 66,
+        "medianMidi": 50,
+        "rangeNames": "Eb2 – F#4 (med D3)",
+        "avgActivityRatio": 0.55
+      },
+      "trombone": {
+        "family": "brass",
+        "scoresPresent": 2,
+        "minMidi": 35,
+        "maxMidi": 68,
+        "medianMidi": 54,
+        "rangeNames": "B1 – Ab4 (med F#3)",
+        "avgActivityRatio": 0.32
+      },
+      "guitar": {
+        "family": "keys_guitar",
+        "scoresPresent": 1,
+        "minMidi": 58,
+        "maxMidi": 72,
+        "medianMidi": 65,
+        "rangeNames": "Bb3 – C5 (med F4)",
+        "avgActivityRatio": 0.08
+      },
+      "piano": {
+        "family": "keys_guitar",
+        "scoresPresent": 1,
+        "minMidi": 71,
+        "maxMidi": 86,
+        "medianMidi": 76,
+        "rangeNames": "B4 – D6 (med E5)",
+        "avgActivityRatio": 0.03
+      },
+      "percussion": {
+        "family": "percussion",
+        "scoresPresent": 2,
+        "minMidi": 36,
+        "maxMidi": 95,
+        "medianMidi": 62,
+        "rangeNames": "C2 – B6 (med D4)",
+        "avgActivityRatio": 0.06
+      },
+      "tuba": {
+        "family": "brass",
+        "scoresPresent": 1,
+        "minMidi": 38,
+        "maxMidi": 54,
+        "medianMidi": 43,
+        "rangeNames": "D2 – F#3 (med G2)",
+        "avgActivityRatio": 0.09
+      }
+    },
+    "topDoublings": [
+      {
+        "pair": "flute + oboe",
+        "unison": 411,
+        "octave": 121,
+        "total": 489
+      },
+      {
+        "pair": "flute + violin1",
+        "unison": 410,
+        "octave": 90,
+        "total": 466
+      },
+      {
+        "pair": "violin1 + violin2",
+        "unison": 199,
+        "octave": 197,
+        "total": 396
+      },
+      {
+        "pair": "cello + contrabass",
+        "unison": 106,
+        "octave": 294,
+        "total": 371
+      },
+      {
+        "pair": "oboe + trumpet",
+        "unison": 281,
+        "octave": 99,
+        "total": 365
+      },
+      {
+        "pair": "flute + violin2",
+        "unison": 223,
+        "octave": 160,
+        "total": 362
+      },
+      {
+        "pair": "clarinet + flute",
+        "unison": 200,
+        "octave": 201,
+        "total": 360
+      },
+      {
+        "pair": "trumpet + violin1",
+        "unison": 110,
+        "octave": 255,
+        "total": 355
+      },
+      {
+        "pair": "cello + trombone",
+        "unison": 256,
+        "octave": 163,
+        "total": 333
+      },
+      {
+        "pair": "clarinet + oboe",
+        "unison": 199,
+        "octave": 151,
+        "total": 328
+      },
+      {
+        "pair": "horn + trumpet",
+        "unison": 191,
+        "octave": 155,
+        "total": 320
+      },
+      {
+        "pair": "bari_sax + contrabass",
+        "unison": 31,
+        "octave": 283,
+        "total": 314
+      },
+      {
+        "pair": "oboe + violin1",
+        "unison": 154,
+        "octave": 160,
+        "total": 309
+      },
+      {
+        "pair": "oboe + violin2",
+        "unison": 218,
+        "octave": 88,
+        "total": 306
+      },
+      {
+        "pair": "clarinet + trumpet",
+        "unison": 237,
+        "octave": 85,
+        "total": 301
+      },
+      {
+        "pair": "horn + oboe",
+        "unison": 91,
+        "octave": 213,
+        "total": 292
+      },
+      {
+        "pair": "trumpet + violin2",
+        "unison": 206,
+        "octave": 95,
+        "total": 290
+      },
+      {
+        "pair": "alto_sax + trumpet",
+        "unison": 184,
+        "octave": 137,
+        "total": 284
+      },
+      {
+        "pair": "trumpet + viola",
+        "unison": 104,
+        "octave": 181,
+        "total": 275
+      },
+      {
+        "pair": "contrabass + trombone",
+        "unison": 100,
+        "octave": 231,
+        "total": 272
+      }
+    ],
+    "perScoreLeadInteraction": [
+      {
+        "title": "Moonbeam_to_Dorico",
+        "avgAccompRolesDuringLead": 6.97,
+        "avgAccompRolesDuringRest": 8.14
+      },
+      {
+        "title": "Stolen Hours",
+        "avgAccompRolesDuringLead": 7.44,
+        "avgAccompRolesDuringRest": 6.5
+      },
+      {
+        "title": "The Waitress 2 MIDI",
+        "avgAccompRolesDuringLead": 9.7,
+        "avgAccompRolesDuringRest": 10.08
+      },
+      {
+        "title": "When That Star Shown Bright Dorico",
+        "avgAccompRolesDuringLead": 8.34,
+        "avgAccompRolesDuringRest": 6.47
+      }
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Riff Author="Ryan Record" Category="Folk" Measures="8" Time-Signature="4/4"
+      Quantize="1/16" Tempo="80" Key="E" Type="ARP" Chord="E" Rating="0"
+      numStr="6" Ver="1.1" Inst="AGM" Path="C:\Users\Worship\Documents\Ample Sound\Riffs\Guitar"
+      Name="Acoustic_Guitar__Main__Bar1_Ample" Ext=".griff">
+  <String ID="6" note="40">
+    <Note FX="0" Velocity="38" Off-Velocity="65" Begin="16" End="16" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="50" Off-Velocity="65" Begin="31" End="32" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="50" Off-Velocity="65" Begin="36" End="43" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+  </String>
+  <String ID="5" note="45">
+    <Note FX="0" Velocity="60" Off-Velocity="65" Begin="25" End="32" Articulation="PM" Fret="9" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="33" Off-Velocity="65" Begin="46" End="48" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="63" Off-Velocity="65" Begin="53" End="60" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="81" Off-Velocity="65" Begin="62" End="64" Articulation="Sus" Fret="9" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+  </String>
+  <String ID="4" note="50">
+    <Note FX="0" Velocity="33" Off-Velocity="65" Begin="2" End="3" Articulation="Sus" Fret="2" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="36" Off-Velocity="65" Begin="4" End="7" Articulation="Sus" Fret="4" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="35" Off-Velocity="65" Begin="8" End="15" Articulation="Sus" Fret="2" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="41" Off-Velocity="65" Begin="17" End="22" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="67" Off-Velocity="65" Begin="23" End="23" Articulation="Sus" Fret="4" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="63" Off-Velocity="65" Begin="24" End="24" Articulation="PM" Fret="4" Legato="Legato Slide" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="60" Off-Velocity="65" Begin="25" End="32" Articulation="PM" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="65" Off-Velocity="65" Begin="50" End="50" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="59" Off-Velocity="65" Begin="51" End="51" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="58" Off-Velocity="65" Begin="52" End="58" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="74" Off-Velocity="65" Begin="59" End="59" Articulation="Sus" Fret="4" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="68" Off-Velocity="65" Begin="60" End="60" Articulation="Sus" Fret="4" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="81" Off-Velocity="65" Begin="61" End="61" Articulation="Sus" Fret="4" Legato="Hammer-On/Pull-Off" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="81" Off-Velocity="65" Begin="62" End="62" Articulation="Sus" Fret="3" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="69" Off-Velocity="65" Begin="63" End="63" Articulation="Sus" Fret="3" Legato="Legato Slide" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="67" Off-Velocity="65" Begin="64" End="64" Articulation="Sus" Fret="4" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="50" Off-Velocity="65" Begin="65" End="65" Articulation="Sus" Fret="4" Legato="Hammer-On/Pull-Off" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="33" Off-Velocity="65" Begin="66" End="73" Articulation="Sus" Fret="2" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+  </String>
+  <String ID="3" note="55">
+    <Note FX="0" Velocity="64" Off-Velocity="65" Begin="13" End="13" Articulation="Sus" Fret="2" Legato="Hammer-On/Pull-Off" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="43" Off-Velocity="65" Begin="14" End="14" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="32" Off-Velocity="65" Begin="15" End="16" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="42" Off-Velocity="65" Begin="19" End="19" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="42" Off-Velocity="65" Begin="20" End="22" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="64" Off-Velocity="65" Begin="23" End="25" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="52" Off-Velocity="65" Begin="26" End="26" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="51" Off-Velocity="65" Begin="27" End="27" Articulation="Sus" Fret="0" Legato="Legato Slide" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="46" Off-Velocity="65" Begin="28" End="28" Articulation="Sus" Fret="2" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="71" Off-Velocity="65" Begin="29" End="29" Articulation="Sus" Fret="2" Legato="Hammer-On/Pull-Off" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="53" Off-Velocity="65" Begin="30" End="31" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="58" Off-Velocity="65" Begin="32" End="32" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="47" Off-Velocity="65" Begin="35" End="38" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="50" Off-Velocity="65" Begin="39" End="41" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="59" Off-Velocity="65" Begin="42" End="42" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="50" Off-Velocity="65" Begin="43" End="46" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="56" Off-Velocity="65" Begin="48" End="48" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="57" Off-Velocity="65" Begin="49" End="52" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="50" Off-Velocity="65" Begin="55" End="57" Articulation="Sus" Fret="1" Legato="Hammer-On/Pull-Off" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="63" Off-Velocity="65" Begin="58" End="58" Articulation="Sus" Fret="2" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="71" Off-Velocity="65" Begin="59" End="62" Articulation="Sus" Fret="2" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="47" Off-Velocity="65" Begin="65" End="66" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="43" Off-Velocity="65" Begin="67" End="67" Articulation="Sus" Fret="0" Legato="Hammer-On/Pull-Off" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="50" Off-Velocity="65" Begin="68" End="68" Articulation="Sus" Fret="1" Legato="Hammer-On/Pull-Off" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="48" Off-Velocity="65" Begin="69" End="70" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="63" Off-Velocity="65" Begin="71" End="72" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="45" Off-Velocity="65" Begin="73" End="76" Articulation="Sus" Fret="0" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+  </String>
+  <String ID="2" note="59">
+  </String>
+  <String ID="1" note="64">
+    <Note FX="0" Velocity="44" Off-Velocity="65" Begin="41" End="44" Articulation="Sus" Fret="17" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="40" Off-Velocity="65" Begin="77" End="80" Articulation="Sus" Fret="16" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="48" Off-Velocity="65" Begin="81" End="84" Articulation="Sus" Fret="10" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+    <Note FX="0" Velocity="39" Off-Velocity="65" Begin="85" End="88" Articulation="Sus" Fret="17" Legato="No Legato" ExpPos="50" Bend-Type="No Bend" Vibrato-Percentage="0" Duration-Percentage="100"/>
+  </String>
+  <Note FX="1" Velocity="23" Off-Velocity="0" Begin="5" End="5" Articulation="Hit Top(Open)"/>
+  <Note FX="1" Velocity="20" Off-Velocity="0" Begin="9" End="9" Articulation="Silent Press"/>
+  <Note FX="1" Velocity="21" Off-Velocity="0" Begin="21" End="21" Articulation="Hit Top(Mute)"/>
+  <Note FX="1" Velocity="24" Off-Velocity="0" Begin="33" End="33" Articulation="Hit Top(Open)"/>
+  <Note FX="1" Velocity="21" Off-Velocity="0" Begin="37" End="37" Articulation="Silent Press"/>
+  <Note FX="1" Velocity="23" Off-Velocity="0" Begin="45" End="45" Articulation="Hit Top(Open)"/>
+  <Note FX="1" Velocity="22" Off-Velocity="0" Begin="57" End="57" Articulation="Hit Top(Open)"/>
+  <Note FX="1" Velocity="23" Off-Velocity="0" Begin="73" End="73" Articulation="Silent Press"/>
+</Riff>

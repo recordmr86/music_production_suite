@@ -1,0 +1,139 @@
+{
+  "source": "tools/composition-suite/test_out/god_eternal_soprano_only.musicxml",
+  "mode": "satb",
+  "key": {
+    "tonicPc": 2,
+    "mode": "major",
+    "keyName": "D major",
+    "confidence": 0.943
+  },
+  "voiceLeadingAudit": {
+    "slots": 20,
+    "parallel5ths": 0,
+    "parallel8ves": 0,
+    "outerContraryPct": 60,
+    "outerObliquePct": 40
+  },
+  "progression": [
+    {
+      "bar": 1,
+      "startQ": 0,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 1,
+      "startQ": 2,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 2,
+      "startQ": 4,
+      "roman": "IV",
+      "quality": "maj"
+    },
+    {
+      "bar": 2,
+      "startQ": 6,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 3,
+      "startQ": 8,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 3,
+      "startQ": 10,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 4,
+      "startQ": 12,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 4,
+      "startQ": 14,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 5,
+      "startQ": 16,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 5,
+      "startQ": 18,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 6,
+      "startQ": 20,
+      "roman": "IV",
+      "quality": "maj"
+    },
+    {
+      "bar": 6,
+      "startQ": 22,
+      "roman": "bVI",
+      "quality": "maj"
+    },
+    {
+      "bar": 7,
+      "startQ": 24,
+      "roman": "V",
+      "quality": "maj"
+    },
+    {
+      "bar": 7,
+      "startQ": 26,
+      "roman": "V",
+      "quality": "maj"
+    },
+    {
+      "bar": 8,
+      "startQ": 28,
+      "roman": "vi",
+      "quality": "min"
+    },
+    {
+      "bar": 8,
+      "startQ": 30,
+      "roman": "vi",
+      "quality": "min"
+    },
+    {
+      "bar": 9,
+      "startQ": 32,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 9,
+      "startQ": 34,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 10,
+      "startQ": 36,
+      "roman": "V",
+      "quality": "maj"
+    },
+    {
+      "bar": 10,
+      "startQ": 38,
+      "roman": "I",
+      "quality": "maj"
+    }
+  ]
+}

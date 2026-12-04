@@ -1,0 +1,996 @@
+{
+  "styleProfile": {
+    "sourceFile": "C:\\Users\\Worship\\Documents\\music_production_suite\\recordings\\New_Acoustic_Idea\\Acoustic_Guitar__Main__Bar1.wav",
+    "durationSec": 16.45,
+    "sampleRate": 44100,
+    "estimatedBpm": 80,
+    "tempoConfidence": 1,
+    "velocityProfile": {
+      "min": 36,
+      "p25": 48,
+      "median": 57,
+      "p75": 67,
+      "max": 84
+    },
+    "techniqueRatesPerMinute": {
+      "slaps": 0,
+      "bodyHits": 21.88,
+      "scratches": 0,
+      "silentPresses": 10.94,
+      "palmMutes": 10.94,
+      "bends": 7.29,
+      "slides": 10.94,
+      "hammerPulls": 51.06,
+      "vibratos": 3.65
+    },
+    "counts": {
+      "totalOnsets": 67,
+      "pitchedNotes": 58,
+      "slaps": 0,
+      "bodyHits": 6,
+      "scratches": 0,
+      "silentPresses": 3,
+      "palmMutes": 3,
+      "bends": 2,
+      "slides": 3,
+      "hammerPulls": 14,
+      "vibratos": 1
+    },
+    "fxPerNoteRatio": 0.155
+  },
+  "events": {
+    "slaps": [],
+    "bodyHits": [
+      {
+        "time": 0.789,
+        "ampleFx": "Hit Top(Open)",
+        "midiNote": 101,
+        "velocity": 23,
+        "confidence": 0.98,
+        "metrics": {
+          "bodyRatio": 0.725,
+          "decayRatio": 0.5,
+          "bodyDecayRatio": 0.3
+        }
+      },
+      {
+        "time": 1.149,
+        "ampleFx": "Hit Top(Open)",
+        "midiNote": 101,
+        "velocity": 23,
+        "confidence": 0.98,
+        "metrics": {
+          "bodyRatio": 0.918,
+          "decayRatio": 0.63,
+          "bodyDecayRatio": 0.48
+        }
+      },
+      {
+        "time": 3.773,
+        "ampleFx": "Hit Top(Mute)",
+        "midiNote": 102,
+        "velocity": 21,
+        "confidence": 0.75,
+        "metrics": {
+          "bodyRatio": 0.556,
+          "decayRatio": 0.37,
+          "bodyDecayRatio": 0.32
+        }
+      },
+      {
+        "time": 6.026,
+        "ampleFx": "Hit Top(Open)",
+        "midiNote": 101,
+        "velocity": 24,
+        "confidence": 0.78,
+        "metrics": {
+          "bodyRatio": 0.581,
+          "decayRatio": 0.85,
+          "bodyDecayRatio": 0.63
+        }
+      },
+      {
+        "time": 8.278,
+        "ampleFx": "Hit Top(Open)",
+        "midiNote": 101,
+        "velocity": 23,
+        "confidence": 0.79,
+        "metrics": {
+          "bodyRatio": 0.585,
+          "decayRatio": 0.52,
+          "bodyDecayRatio": 0.4
+        }
+      },
+      {
+        "time": 10.495,
+        "ampleFx": "Hit Top(Open)",
+        "midiNote": 101,
+        "velocity": 22,
+        "confidence": 0.93,
+        "metrics": {
+          "bodyRatio": 0.686,
+          "decayRatio": 0.8,
+          "bodyDecayRatio": 0.75
+        }
+      }
+    ],
+    "scratches": [],
+    "silentPresses": [
+      {
+        "time": 1.533,
+        "ampleFx": "Silent Press",
+        "midiNote": 91,
+        "velocity": 20,
+        "confidence": 0.6,
+        "metrics": {
+          "preRms": 0.0163,
+          "fastDecayRatio": 0.46
+        }
+      },
+      {
+        "time": 6.769,
+        "ampleFx": "Silent Press",
+        "midiNote": 91,
+        "velocity": 21,
+        "confidence": 0.62,
+        "metrics": {
+          "preRms": 0.0156,
+          "fastDecayRatio": 0.43
+        }
+      },
+      {
+        "time": 13.514,
+        "ampleFx": "Silent Press",
+        "midiNote": 91,
+        "velocity": 23,
+        "confidence": 0.55,
+        "metrics": {
+          "preRms": 0.0324,
+          "fastDecayRatio": 0.5
+        }
+      }
+    ],
+    "palmMutes": [
+      {
+        "time": 4.516,
+        "midi": 53,
+        "noteName": "F3",
+        "ampleArticulation": "PM",
+        "midiKeyswitch": 26,
+        "velocity": 61,
+        "decayRatio": 0.3
+      },
+      {
+        "time": 14.257,
+        "midi": 80,
+        "noteName": "G#5",
+        "ampleArticulation": "PM",
+        "midiKeyswitch": 26,
+        "velocity": 37,
+        "decayRatio": 0.24
+      },
+      {
+        "time": 15.755,
+        "midi": 81,
+        "noteName": "A5",
+        "ampleArticulation": "PM",
+        "midiKeyswitch": 26,
+        "velocity": 36,
+        "decayRatio": 0.25
+      }
+    ],
+    "bends": [
+      {
+        "time": 2.276,
+        "baseMidi": 56,
+        "noteName": "G#3",
+        "bendSemitones": 0.83,
+        "bendType": "Bend",
+        "peakTime": 2.368,
+        "ampleBendType": "Bend",
+        "midiPitchBendPeak": 11591
+      },
+      {
+        "time": 5.294,
+        "baseMidi": 56,
+        "noteName": "G#3",
+        "bendSemitones": 0.82,
+        "bendType": "Bend",
+        "peakTime": 5.433,
+        "ampleBendType": "Bend",
+        "midiPitchBendPeak": 11550
+      }
+    ],
+    "slides": [
+      {
+        "time": 4.516,
+        "fromMidi": 53,
+        "toMidi": 55,
+        "semitones": 2,
+        "ampleLegato": "Legato Slide",
+        "midiKeyswitch": 28
+      },
+      {
+        "time": 5.074,
+        "fromMidi": 55,
+        "toMidi": 57,
+        "semitones": 1,
+        "ampleLegato": "Legato Slide",
+        "midiKeyswitch": 28
+      },
+      {
+        "time": 11.842,
+        "fromMidi": 53,
+        "toMidi": 55,
+        "semitones": 2,
+        "ampleLegato": "Legato Slide",
+        "midiKeyswitch": 28
+      }
+    ],
+    "hammerPulls": [
+      {
+        "time": 2.473,
+        "fromMidi": 57,
+        "toMidi": 55,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 4.214,
+        "fromMidi": 55,
+        "toMidi": 54,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 4.516,
+        "fromMidi": 54,
+        "toMidi": 53,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 5.074,
+        "fromMidi": 55,
+        "toMidi": 57,
+        "direction": "Hammer-On",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 5.492,
+        "fromMidi": 57,
+        "toMidi": 55,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 9.125,
+        "fromMidi": 55,
+        "toMidi": 53,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 10.925,
+        "fromMidi": 57,
+        "toMidi": 54,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 11.459,
+        "fromMidi": 54,
+        "toMidi": 53,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 11.842,
+        "fromMidi": 53,
+        "toMidi": 54,
+        "direction": "Hammer-On",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 12.016,
+        "fromMidi": 54,
+        "toMidi": 55,
+        "direction": "Hammer-On",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 12.086,
+        "fromMidi": 55,
+        "toMidi": 54,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 12.249,
+        "fromMidi": 54,
+        "toMidi": 52,
+        "direction": "Pull-Off",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 12.423,
+        "fromMidi": 52,
+        "toMidi": 55,
+        "direction": "Hammer-On",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      },
+      {
+        "time": 12.597,
+        "fromMidi": 55,
+        "toMidi": 56,
+        "direction": "Hammer-On",
+        "ampleLegato": "Hammer-On/Pull-Off",
+        "midiKeyswitch": 29
+      }
+    ],
+    "vibratos": [
+      {
+        "time": 3.019,
+        "midi": 53,
+        "noteName": "F3",
+        "rateHz": 4.5,
+        "depthCents": 37.2,
+        "ampleVibratoPct": 41,
+        "midiCC1": 52
+      }
+    ],
+    "notes": [
+      {
+        "time": 0.035,
+        "durationSec": 0.209,
+        "midi": 0,
+        "noteName": null,
+        "velocity": 46,
+        "rms": 0.0275,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 0.244,
+        "durationSec": 0.372,
+        "midi": 52,
+        "noteName": "E3",
+        "velocity": 36,
+        "rms": 0.0101,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 0.615,
+        "durationSec": 0.174,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 39,
+        "rms": 0.0187,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 1.289,
+        "durationSec": 0.244,
+        "midi": 52,
+        "noteName": "E3",
+        "velocity": 38,
+        "rms": 0.0175,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 2.276,
+        "durationSec": 0.197,
+        "midi": 57,
+        "noteName": "A3",
+        "velocity": 70,
+        "rms": 0.0949,
+        "articulation": "Sus",
+        "bend": "Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 2.473,
+        "durationSec": 0.139,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 49,
+        "rms": 0.0322,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 2.612,
+        "durationSec": 0.163,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 38,
+        "rms": 0.0172,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 2.775,
+        "durationSec": 0.244,
+        "midi": 43,
+        "noteName": "G2",
+        "velocity": 36,
+        "rms": 0.0159,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 3.019,
+        "durationSec": 0.395,
+        "midi": 53,
+        "noteName": "F3",
+        "velocity": 44,
+        "rms": 0.0241,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 41
+      },
+      {
+        "time": 3.413,
+        "durationSec": 0.186,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 48,
+        "rms": 0.0297,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 3.599,
+        "durationSec": 0.174,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 48,
+        "rms": 0.03,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 4.156,
+        "durationSec": 0.058,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 70,
+        "rms": 0.0969,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 4.214,
+        "durationSec": 0.104,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 70,
+        "rms": 0.0994,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 4.319,
+        "durationSec": 0.093,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 66,
+        "rms": 0.0803,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 4.412,
+        "durationSec": 0.104,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 63,
+        "rms": 0.0664,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 4.516,
+        "durationSec": 0.232,
+        "midi": 53,
+        "noteName": "F3",
+        "velocity": 61,
+        "rms": 0.059,
+        "articulation": "PM",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 4.748,
+        "durationSec": 0.186,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 58,
+        "rms": 0.0513,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 4.934,
+        "durationSec": 0.139,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 57,
+        "rms": 0.0492,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 5.074,
+        "durationSec": 0.221,
+        "midi": 57,
+        "noteName": "A3",
+        "velocity": 52,
+        "rms": 0.0362,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 5.294,
+        "durationSec": 0.197,
+        "midi": 57,
+        "noteName": "A3",
+        "velocity": 77,
+        "rms": 0.1436,
+        "articulation": "Sus",
+        "bend": "Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 5.492,
+        "durationSec": 0.163,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 59,
+        "rms": 0.0552,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 5.654,
+        "durationSec": 0.186,
+        "midi": 43,
+        "noteName": "G2",
+        "velocity": 48,
+        "rms": 0.0304,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 5.84,
+        "durationSec": 0.186,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 64,
+        "rms": 0.0723,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 6.385,
+        "durationSec": 0.186,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 53,
+        "rms": 0.0382,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 6.571,
+        "durationSec": 0.197,
+        "midi": 43,
+        "noteName": "G2",
+        "velocity": 48,
+        "rms": 0.0305,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 7.129,
+        "durationSec": 0.395,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 56,
+        "rms": 0.0465,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 7.523,
+        "durationSec": 0.163,
+        "midi": 81,
+        "noteName": "A5",
+        "velocity": 41,
+        "rms": 0.021,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 7.686,
+        "durationSec": 0.197,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 65,
+        "rms": 0.0724,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 7.883,
+        "durationSec": 0.395,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 56,
+        "rms": 0.0457,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 8.464,
+        "durationSec": 0.441,
+        "midi": 48,
+        "noteName": "C3",
+        "velocity": 36,
+        "rms": 0.0103,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 8.905,
+        "durationSec": 0.116,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 62,
+        "rms": 0.0636,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 9.021,
+        "durationSec": 0.104,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 63,
+        "rms": 0.065,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 9.125,
+        "durationSec": 0.29,
+        "midi": 53,
+        "noteName": "F3",
+        "velocity": 68,
+        "rms": 0.0881,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 9.416,
+        "durationSec": 0.197,
+        "midi": 53,
+        "noteName": "F3",
+        "velocity": 62,
+        "rms": 0.0648,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 9.613,
+        "durationSec": 0.174,
+        "midi": 53,
+        "noteName": "F3",
+        "velocity": 61,
+        "rms": 0.0592,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 9.787,
+        "durationSec": 0.348,
+        "midi": 45,
+        "noteName": "A2",
+        "velocity": 66,
+        "rms": 0.0781,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 10.136,
+        "durationSec": 0.36,
+        "midi": 56,
+        "noteName": "G#3",
+        "velocity": 56,
+        "rms": 0.0464,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 10.67,
+        "durationSec": 0.186,
+        "midi": 57,
+        "noteName": "A3",
+        "velocity": 69,
+        "rms": 0.0901,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 10.855,
+        "durationSec": 0.07,
+        "midi": 57,
+        "noteName": "A3",
+        "velocity": 66,
+        "rms": 0.078,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 10.925,
+        "durationSec": 0.093,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 77,
+        "rms": 0.1445,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 11.018,
+        "durationSec": 0.093,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 71,
+        "rms": 0.1033,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 11.111,
+        "durationSec": 0.163,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 67,
+        "rms": 0.0814,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 11.273,
+        "durationSec": 0.093,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 84,
+        "rms": 0.2853,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 11.366,
+        "durationSec": 0.093,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 84,
+        "rms": 0.2076,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 11.459,
+        "durationSec": 0.186,
+        "midi": 53,
+        "noteName": "F3",
+        "velocity": 81,
+        "rms": 0.1743,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 11.645,
+        "durationSec": 0.197,
+        "midi": 53,
+        "noteName": "F3",
+        "velocity": 72,
+        "rms": 0.1088,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 11.842,
+        "durationSec": 0.174,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 70,
+        "rms": 0.0965,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 12.016,
+        "durationSec": 0.07,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 53,
+        "rms": 0.0399,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 12.086,
+        "durationSec": 0.163,
+        "midi": 54,
+        "noteName": "F#3",
+        "velocity": 42,
+        "rms": 0.0218,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 12.249,
+        "durationSec": 0.174,
+        "midi": 52,
+        "noteName": "E3",
+        "velocity": 36,
+        "rms": 0.0126,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 12.423,
+        "durationSec": 0.174,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 49,
+        "rms": 0.0309,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 12.597,
+        "durationSec": 0.174,
+        "midi": 56,
+        "noteName": "G#3",
+        "velocity": 56,
+        "rms": 0.045,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 12.771,
+        "durationSec": 0.348,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 54,
+        "rms": 0.0408,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 13.119,
+        "durationSec": 0.337,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 69,
+        "rms": 0.0909,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 13.456,
+        "durationSec": 0.058,
+        "midi": 55,
+        "noteName": "G3",
+        "velocity": 51,
+        "rms": 0.0347,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 14.257,
+        "durationSec": 0.755,
+        "midi": 80,
+        "noteName": "G#5",
+        "velocity": 37,
+        "rms": 0.0162,
+        "articulation": "PM",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 15.012,
+        "durationSec": 0.743,
+        "midi": 74,
+        "noteName": "D5",
+        "velocity": 45,
+        "rms": 0.025,
+        "articulation": "Sus",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      },
+      {
+        "time": 15.755,
+        "durationSec": 0.639,
+        "midi": 81,
+        "noteName": "A5",
+        "velocity": 36,
+        "rms": 0.0148,
+        "articulation": "PM",
+        "bend": "No Bend",
+        "vibratoPct": 0
+      }
+    ]
+  }
+}

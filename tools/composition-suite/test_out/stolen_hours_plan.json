@@ -1,0 +1,163 @@
+{
+  "source": "tools/composition-suite/test_out/stolen_hours_tenor_24bars.musicxml",
+  "mode": "orchestra",
+  "key": {
+    "tonicPc": 7,
+    "mode": "major",
+    "keyName": "G major",
+    "confidence": 0.909
+  },
+  "voiceLeadingAudit": {
+    "slots": 24,
+    "parallel5ths": 0,
+    "parallel8ves": 0,
+    "outerContraryPct": 50,
+    "outerObliquePct": 33.3
+  },
+  "progression": [
+    {
+      "bar": 1,
+      "startQ": 0,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 2,
+      "startQ": 3,
+      "roman": "V",
+      "quality": "maj"
+    },
+    {
+      "bar": 3,
+      "startQ": 6,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 4,
+      "startQ": 9,
+      "roman": "V",
+      "quality": "maj"
+    },
+    {
+      "bar": 5,
+      "startQ": 12,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 6,
+      "startQ": 15,
+      "roman": "I",
+      "quality": "maj"
+    },
+    {
+      "bar": 7,
+      "startQ": 18,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 8,
+      "startQ": 21,
+      "roman": "ii7",
+      "quality": "min7"
+    },
+    {
+      "bar": 9,
+      "startQ": 24,
+      "roman": "ii7",
+      "quality": "min7"
+    },
+    {
+      "bar": 10,
+      "startQ": 27,
+      "roman": "ii7",
+      "quality": "min7"
+    },
+    {
+      "bar": 11,
+      "startQ": 30,
+      "roman": "ii7",
+      "quality": "min7"
+    },
+    {
+      "bar": 12,
+      "startQ": 33,
+      "roman": "ii7",
+      "quality": "min7"
+    },
+    {
+      "bar": 13,
+      "startQ": 36,
+      "roman": "ii7",
+      "quality": "min7"
+    },
+    {
+      "bar": 14,
+      "startQ": 39,
+      "roman": "bVII",
+      "quality": "maj"
+    },
+    {
+      "bar": 15,
+      "startQ": 42,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 16,
+      "startQ": 45,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 17,
+      "startQ": 48,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 18,
+      "startQ": 51,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 19,
+      "startQ": 54,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 20,
+      "startQ": 57,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 21,
+      "startQ": 60,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 22,
+      "startQ": 63,
+      "roman": "vi7",
+      "quality": "min7"
+    },
+    {
+      "bar": 23,
+      "startQ": 66,
+      "roman": "V7",
+      "quality": "dom7"
+    },
+    {
+      "bar": 24,
+      "startQ": 69,
+      "roman": "I",
+      "quality": "maj"
+    }
+  ]
+}

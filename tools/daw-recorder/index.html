@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Production Suite — DAW Sound Recorder</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- TOP TRANSPORT BAR -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-dot"></div>
+      <h1>Suite DAW Recorder</h1>
+      <span id="serverBadge" class="mode-badge">Standalone HTML</span>
+    </div>
+
+    <div class="transport-group">
+      <div class="field">
+        <label for="projectName">Project</label>
+        <input id="projectName" type="text" value="New_Acoustic_Idea" />
+      </div>
+      <div class="field">
+        <label for="bpmInput">BPM</label>
+        <input id="bpmInput" type="number" min="40" max="240" value="80" />
+      </div>
+      <button id="tapTempoBtn" class="btn btn-sm" title="Tap repeatedly to set tempo">Tap</button>
+      <div class="field">
+        <label for="timeSigSelect">Meter</label>
+        <select id="timeSigSelect">
+          <option value="4/4" selected>4/4</option>
+          <option value="3/4">3/4</option>
+          <option value="6/8">6/8</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="keySelect">Key</label>
+        <select id="keySelect">
+          <option>C</option><option>G</option><option>D</option><option>A</option><option selected>E</option>
+          <option>B</option><option>F</option><option>Bb</option><option>Eb</option><option>Ab</option>
+          <option>Am</option><option>Em</option><option>Dm</option><option>Bm</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="transport-group">
+      <div class="lcd" id="positionLcd">
+        001.1.00
+        <small id="timeLcd">00:00.00</small>
+      </div>
+      <button id="rewindBtn" class="btn" title="Jump to Bar 1 (Home)">⏮ Bar 1</button>
+      <button id="playBtn" class="btn btn-play" title="Play / Stop (Space)">▶ Play</button>
+      <button id="recBtn" class="btn btn-rec" title="Record on Armed Track (R)">● Record</button>
+      <button id="stopBtn" class="btn" title="Stop">■ Stop</button>
+    </div>
+  </header>
+
+  <!-- SECONDARY BAR: INPUT, METER, START BAR, COUNT-IN, METRONOME -->
+  <section class="subbar">
+    <div class="field">
+      <label for="micSelect">Mic</label>
+      <select id="micSelect"><option value="">Click Enable Mic...</option></select>
+    </div>
+    <button id="enableMicBtn" class="btn btn-sm btn-primary">Enable Mic</button>
+
+    <div class="meter-wrap">
+      <span style="font-size:11px;color:var(--muted)">IN</span>
+      <div class="meter-bar"><div id="meterFill" class="meter-fill"></div></div>
+      <span id="meterDb" class="meter-db">-∞ dB</span>
+    </div>
+
+    <div class="field" title="Bar to start playback or punch-in recording">
+      <label for="startBarInput">Start Bar</label>
+      <input id="startBarInput" type="number" min="1" max="128" value="1" />
+    </div>
+    <div class="field" title="Beat within the Start Bar">
+      <label for="startBeatInput">Beat</label>
+      <input id="startBeatInput" type="number" min="1" max="6" value="1" />
+    </div>
+    <button id="jumpStartBtn" class="btn btn-sm">Go</button>
+
+    <div class="field">
+      <label for="countInSelect">Count-In</label>
+      <select id="countInSelect">
+        <option value="0">Off</option>
+        <option value="1" selected>1 Bar</option>
+        <option value="2">2 Bars</option>
+      </select>
+    </div>
+
+    <button id="metroToggle" class="toggle-chip on">🔔 Click: ON</button>
+
+    <div class="field" title="Compensate browser audio input latency when overdubbing">
+      <label for="latencyInput">Latency ms</label>
+      <input id="latencyInput" type="number" min="0" max="250" value="35" />
+    </div>
+
+    <div class="field">
+      <label for="zoomRange">Zoom</label>
+      <input id="zoomRange" type="range" min="36" max="160" value="80" style="width:70px" />
+    </div>
+  </section>
+
+  <!-- MAIN WORKSPACE -->
+  <main class="workspace">
+    <!-- DAW TIMELINE -->
+    <div class="daw-area">
+      <div class="ruler-row">
+        <div class="track-header-spacer">
+          <span>TRACKS</span>
+          <button id="addTrackBtn" class="btn btn-sm">+ Track</button>
+        </div>
+        <div class="ruler-scroll" id="rulerScroll">
+          <canvas id="rulerCanvas"></canvas>
+        </div>
+      </div>
+
+      <div class="tracks-scroll" id="tracksScroll">
+        <div id="tracksContainer" style="position:relative;"></div>
+        <div id="playheadLine" class="playhead-line" style="left:250px;"></div>
+      </div>
+    </div>
+
+    <!-- RIGHT INSPECTOR & AMPLE / EXPORT PIPELINE -->
+    <aside class="inspector">
+      <div class="card">
+        <h2>Selected Clip</h2>
+        <div id="noClipHint" class="hint">
+          Record a take or click any clip on the timeline to inspect, nudge its start bar, export WAV, or send straight to Ample Guitar M.
+        </div>
+        <div id="clipDetails" style="display:none; flex-direction:column; gap:8px;">
+          <div class="inspector-wave-wrap">
+            <div class="inspector-wave-meta">
+              <span>CLIP WAVEFORM (click to audition)</span>
+              <span id="clipPeakDb">Peak: -∞ dB</span>
+            </div>
+            <canvas id="clipWaveCanvas"></canvas>
+          </div>
+          <div class="kv-grid">
+            <div class="kv">
+              <span>Clip Name</span>
+              <input id="clipNameInput" type="text" />
+            </div>
+            <div class="kv">
+              <span>Duration</span>
+              <strong id="clipDurText">0.00s</strong>
+            </div>
+            <div class="kv">
+              <span>Start Bar (1-based)</span>
+              <input id="clipStartBarInput" type="number" min="1" max="128" step="1" />
+            </div>
+            <div class="kv">
+              <span>Start Beat (1-based)</span>
+              <input id="clipStartBeatInput" type="number" min="1" max="6" step="0.25" />
+            </div>
+          </div>
+
+          <div class="nuance-box">
+            <div class="nuance-title">Ample Nuance & Velocity Tuning</div>
+            <div class="nuance-grid">
+              <label>Slap Sens <span id="slapSensVal">1.0</span>
+                <input id="slapSensInput" type="range" min="0.5" max="1.6" step="0.1" value="1.0" />
+              </label>
+              <label>Dynamics <span id="dynVal">1.0</span>
+                <input id="dynInput" type="range" min="0.5" max="1.6" step="0.1" value="1.0" />
+              </label>
+              <label>Legato KS <span id="legatoSensVal">1.0</span>
+                <input id="legatoSensInput" type="range" min="0.5" max="1.6" step="0.1" value="1.0" />
+              </label>
+              <label>FX Level <span id="fxLevelVal">1.0</span>
+                <input id="fxLevelInput" type="range" min="0.5" max="1.6" step="0.1" value="1.0" />
+              </label>
+            </div>
+          </div>
+
+          <div class="btn-stack">
+            <button id="dlClipRawBtn" class="btn">⬇ Download Clip WAV (From Start Bar)</button>
+            <button id="dlClipAlignedBtn" class="btn" title="Pads silence from Bar 1 to Clip Start Bar so it drops right into Reaper on Bar 1">⬇ Download Bar-1 Aligned WAV (Reaper Ready)</button>
+            <button id="saveAnalyzeBtn" class="btn btn-purple" title="Saves WAV + session.json to workspace and runs Ample Guitar DSP analysis">🎸 Save & Analyze for Ample Guitar</button>
+            <button id="genRifferBtn" class="btn btn-primary" title="Saves, analyzes, and generates Ample Guitar .griff, .agmstate & .mid in one click">✨ Generate Ample Riffer (.griff) + MIDI</button>
+            <button id="renderAmpleBtn" class="btn btn-purple" title="Generates Ample files, renders through Reaper + Ample Guitar M, and drops the audio back onto the timeline">🔊 Render with Ample Guitar M (Reaper)</button>
+            <button id="deleteClipBtn" class="btn btn-sm" style="color:#ff6b7a">🗑 Delete Clip</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card ai-studio-card">
+        <h2>✨ AI Music Studio <span class="ai-badge">ACE-Step 1.5</span></h2>
+
+        <div class="ai-mode-tabs" id="aiModeTabs">
+          <button type="button" class="ai-tab active" data-mode="midi2ai" title="Convert any MIDI or MusicXML file into realistic AI studio audio">MIDI → AI</button>
+          <button type="button" class="ai-tab" data-mode="cover" title="Reimagine your selected DAW audio clip into a full studio arrangement">Cover Clip</button>
+          <button type="button" class="ai-tab" data-mode="text2music" title="Generate a brand-new song from prompt + lyrics (Suno style)">New Song</button>
+          <button type="button" class="ai-tab" data-mode="repaint" title="Regenerate a section of the selected clip">Repaint</button>
+        </div>
+
+        <div id="aiMidiSection" class="ai-section">
+          <div class="ai-field">
+            <label for="aiScoreSelect">Workspace MIDI / MusicXML</label>
+            <select id="aiScoreSelect">
+              <option value="">-- Pick workspace score or upload below --</option>
+            </select>
+          </div>
+          <div class="ai-row">
+            <label class="btn btn-sm" style="flex:1; justify-content:center;">
+              📂 Upload .mid / .musicxml
+              <input id="aiMidiFileInput" type="file" accept=".mid,.midi,.musicxml,.xml" style="display:none" />
+            </label>
+            <select id="aiTimbreSelect" title="Guide synth timbre for MIDI preview & AI conditioning" style="width:110px">
+              <option value="ensemble">Ensemble</option>
+              <option value="guitar">Guitar</option>
+              <option value="piano">Piano</option>
+              <option value="strings">Strings</option>
+            </select>
+          </div>
+          <div id="aiMidiFileBadge" class="hint" style="display:none; color:#4ea1ff;"></div>
+        </div>
+
+        <div id="aiRepaintSection" class="ai-section" style="display:none;">
+          <div class="ai-row">
+            <div class="ai-field" style="flex:1">
+              <label for="aiRepaintStart">Repaint Start (s)</label>
+              <input id="aiRepaintStart" type="number" min="0" step="0.5" value="0" />
+            </div>
+            <div class="ai-field" style="flex:1">
+              <label for="aiRepaintEnd">Repaint End (s)</label>
+              <input id="aiRepaintEnd" type="number" min="0" step="0.5" value="8" />
+            </div>
+          </div>
+        </div>
+
+        <div class="ai-field">
+          <label for="aiPromptInput">Style / Production Prompt</label>
+          <textarea id="aiPromptInput" rows="2" placeholder="warm acoustic fingerstyle guitar, lush studio cello, soft brush drums, indie worship, intimate studio mix">warm acoustic fingerstyle guitar, lush cello pad, gentle upright bass, intimate studio folk worship mix</textarea>
+          <div class="ai-presets">
+            <button type="button" class="ai-chip" data-prompt="warm acoustic fingerstyle guitar, lush cello pad, gentle upright bass, intimate folk worship studio mix">Acoustic Folk</button>
+            <button type="button" class="ai-chip" data-prompt="cinematic modern orchestra, warm strings, French horns, grand piano, lush film score studio recording">Orchestra</button>
+            <button type="button" class="ai-chip" data-prompt="modern acoustic worship band, warm grand piano, electric swells, tight drums, studio anthem">Worship Band</button>
+            <button type="button" class="ai-chip" data-prompt="intimate singer-songwriter acoustic guitar and warm soulful male lead vocal, close condenser mic, studio quality">Acoustic + Vocal</button>
+          </div>
+        </div>
+
+        <div class="ai-row" style="align-items:center; justify-content:space-between;">
+          <label class="ai-check"><input id="aiInstrumentalCheck" type="checkbox" checked /> Instrumental</label>
+          <div class="ai-inline-num">
+            <label for="aiDurationInput">Sec</label>
+            <input id="aiDurationInput" type="number" min="8" max="120" value="20" style="width:52px" />
+          </div>
+          <div class="ai-inline-num" id="aiFidelityWrap" title="0.45-0.60 = cleanest full-band studio cover; 0.65-0.75 = tighter to your exact guitar">
+            <label for="aiCoverStrength">Fidelity <span id="aiCoverStrengthVal">0.55</span></label>
+            <input id="aiCoverStrength" type="range" min="0.20" max="0.95" step="0.05" value="0.55" style="width:68px" />
+          </div>
+        </div>
+
+        <div class="ai-field" id="aiLyricsWrap" style="display:none;">
+          <label for="aiLyricsInput">Lyrics ([verse], [chorus], ...)</label>
+          <textarea id="aiLyricsInput" rows="3" placeholder="[verse]&#10;Write your lyrics here..."></textarea>
+        </div>
+
+        <details class="ai-settings" open>
+          <summary>Backend & GPU Connection <span id="aiTokenStatus" class="ai-token-pill">Ready</span></summary>
+          <div class="ai-settings-body">
+            <div class="ai-field">
+              <label for="aiBackendSelect">AI Engine Backend</label>
+              <select id="aiBackendSelect">
+                <option value="custom">Free Google Colab / Local ACE-Step 1.5 URL (Best — All Modes)</option>
+                <option value="acestep-hf-jam">ACE-Step Jam Turbo (HF Free GPU — Verified New Song)</option>
+                <option value="acestep-hf-v15">ACE-Step v1.5 (HF Public Space — Cover / MIDI→AI)</option>
+              </select>
+            </div>
+            <div class="ai-field" id="aiCustomUrlWrap">
+              <label for="aiCustomUrlInput">Colab / Local Server URL</label>
+              <input id="aiCustomUrlInput" type="text" placeholder="Paste https://xxxx.gradio.live from Colab or http://127.0.0.1:8001" />
+            </div>
+            <div class="ai-field" id="aiHfTokenWrap" style="display:none;">
+              <label for="aiHfTokenInput">Free HF Token (<a href="https://huggingface.co/settings/tokens" target="_blank" rel="noopener">get Read token</a>)</label>
+              <input id="aiHfTokenInput" type="password" placeholder="hf_... (saved locally)" />
+            </div>
+          </div>
+        </details>
+
+        <div id="aiStatusBanner" class="ai-status-banner" style="display:none;"></div>
+
+        <div class="btn-stack">
+          <button id="aiPreviewMidiBtn" class="btn">🎹 Render MIDI Guide Track (Instant Offline)</button>
+          <button id="aiGenerateBtn" class="btn btn-ai">✨ Generate AI Studio Audio (ACE-Step 1.5)</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Session & Suite Handoff</h2>
+        <div class="hint">
+          Save the whole multi-track session (WAVs + <code>session.json</code> with tempo, meter, key, and exact bar/beat placements) so Antigravity can process every part.
+        </div>
+        <div class="field" style="width:100%">
+          <label for="scorePathInput">Optional MusicXML</label>
+          <input id="scorePathInput" type="text" placeholder="path/to/score.musicxml" style="width:100%" />
+        </div>
+        <div class="btn-stack">
+          <button id="loadWorkspaceBtn" class="btn btn-purple">🔄 Load Workspace Recordings & Renders</button>
+          <button id="saveSessionBtn" class="btn btn-primary">💾 Save Full Session to Workspace</button>
+          <button id="dlSessionJsonBtn" class="btn">⬇ Download session.json Manifest</button>
+          <label class="btn" style="justify-content:center;">
+            📂 Import Backing WAV onto Armed Track
+            <input id="importAudioInput" type="file" accept="audio/*" style="display:none" />
+          </label>
+        </div>
+      </div>
+
+      <div class="card" style="flex:1; min-height:140px;">
+        <h2>Activity & DSP Output</h2>
+        <div id="statusLog" class="status-log">Ready.
+Tip: Click "Enable Mic", set BPM and Start Bar (e.g. Bar 1 for Main Guitar, Bar 5 for Lead Line), then hit Record!</div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- COUNT-IN OVERLAY -->
+  <div id="countdownBanner" class="countdown-banner">
+    <span id="countdownNum">1</span>
+    <small id="countdownSub">COUNT-IN → BAR 1</small>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
